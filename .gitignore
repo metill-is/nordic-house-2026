@@ -1,0 +1,6 @@
+/.quarto/
+**/*.quarto_ipynb
+_freeze/
+.DS_Store
+*.Rproj
+.Rproj.user/

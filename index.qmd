@@ -1,0 +1,135 @@
+---
+title: "Hvað segja Íslendingar um málið?"
+subtitle: "Kerfisbundin greining á ESB-umræðunni í fjölmiðlum, stjórnmálaflokkum og hagsmunasamtökum"
+author:
+  - name: Brynjólfur Gauti Guðrúnar Jónsson
+format:
+  revealjs:
+    theme: theme.scss
+    slide-number: false
+    progress: false
+    hash: true
+    navigation-mode: linear
+    controls: false
+    touch: true
+    width: 1920
+    height: 1080
+    margin: 0.08
+    center: true
+    center-title-slide: true
+    transition: fade
+    transition-speed: fast
+    auto-stretch: false
+    footer: "esbvaktin.is/althjodamalastofnun · 14. apríl"
+---
+
+
+## {data-name="Upphaf" .center .centered-text}
+
+::: {.hero-statement}
+Spurningin er um **viðræður**, en umræðan er oft um **aðild**.
+:::
+
+::: {.hero-follow}
+Umræðan gerir lítinn greinarmun á þessu tvennu.
+:::
+
+<div class="headline-stack fragment">
+<div class="db-card hl--membership"><div class="db-card-header"><span class="db-source">Vísir</span><time>31. mars</time></div><div class="db-card-title">„Hvað kostar möguleg <strong>aðild</strong> Íslands að Evrópusambandinu?"</div></div>
+<div class="db-card hl--negotiation"><div class="db-card-header"><span class="db-source">Vísir</span><time>10. mars</time></div><div class="db-card-title">„Hvað gerist ef kosið verður að halda áfram <strong>viðræðum</strong>?"</div></div>
+<div class="db-card hl--membership"><div class="db-card-header"><span class="db-source">RÚV</span><time>7. mars</time></div><div class="db-card-title">„ESB <strong>aðild</strong> hefði veruleg neikvæð áhrif á bænda"</div></div>
+<div class="db-card hl--negotiation"><div class="db-card-header"><span class="db-source">Morgunblaðið</span><time>9. mars</time></div><div class="db-card-title">„Segja '<strong>samningaviðræður</strong>' vera villandi hugtak"</div></div>
+<div class="db-card hl--membership"><div class="db-card-header"><span class="db-source">DV</span><time>21. mars</time></div><div class="db-card-title">„Svona eykst sjálfstæði Íslands með ESB-<strong>aðild</strong>"</div></div>
+</div>
+
+<div class="headline-note fragment">Allar úr gagnagrunni ESB Vaktarinnar</div>
+
+## {data-name="Aðferð" .no-heading}
+
+<div class="pipeline">
+
+<div class="pipeline-step fragment">
+  <span class="pipeline-icon">1</span>
+  <span class="pipeline-label">Umræða</span>
+  <span class="pipeline-desc">Greinar, ræður og viðtöl skoðuð</span>
+  <span class="pipeline-count">343 greinar</span>
+</div>
+
+<span class="pipeline-arrow">→</span>
+
+<div class="pipeline-step fragment">
+  <span class="pipeline-icon">2</span>
+  <span class="pipeline-label">Fullyrðingar</span>
+  <span class="pipeline-desc">Mælanlegar staðhæfingar dregnar út</span>
+  <span class="pipeline-count">2.154 skráðar</span>
+</div>
+
+<span class="pipeline-arrow">→</span>
+
+<div class="pipeline-step fragment">
+  <span class="pipeline-icon">3</span>
+  <span class="pipeline-label">Heimildir</span>
+  <span class="pipeline-desc">Bornar saman við gögn og lagaákvæði</span>
+  <span class="pipeline-count">499 heimildir</span>
+</div>
+
+<span class="pipeline-arrow">→</span>
+
+<div class="pipeline-step fragment">
+  <span class="pipeline-icon">4</span>
+  <span class="pipeline-label">Mat</span>
+  <span class="pipeline-desc">Fullyrðingar flokkaðar eftir gæðum</span>
+  <span class="pipeline-verdicts"><span style="color:#2e6a4f">●</span> <span style="color:#8a6a1e">●</span> <span style="color:#6b6358">●</span> <span style="color:#a63a2b">●</span> <span style="color:#8b3d5e">●</span></span>
+</div>
+
+</div>
+
+<div class="pipeline-example fragment"><span class="ex-cell"><span class="ex-label">Grein</span><span class="ex-content"><em>„Líklega er hlutfallið komið eitthvað nær 20% í dag en hins vegar óraveg frá 75-80%."</em><span class="ex-source">Stjórnmálin · 24. mars</span></span></span><span class="ex-arrow">→</span><span class="ex-cell"><span class="ex-label">Fullyrðing</span><span class="ex-content">„Ísland hafi innleitt 80% af regluverki ESB"</span></span><span class="ex-arrow">→</span><span class="ex-cell"><span class="ex-label">Heimildir</span><span class="ex-content"><span class="ev-id">EEA-LEGAL-001</span> · <span class="ev-id">EEA-DATA-017</span> · <span class="ev-id">EEA-LEGAL-006</span></span></span><span class="ex-arrow">→</span><span class="ex-verdict ex-verdict--partial">að hluta staðfest</span></div>
+
+
+## {data-name="Gæði"}
+
+![](figures/verdicts.svg){width="100%"}
+
+
+
+## {data-name="Umræðan"}
+
+![](figures/topics.svg){width="100%"}
+
+
+## {data-name="Niðurstaða" .center .centered-text}
+
+::: {.hero-statement}
+Stærsta tækifærið er að greina hvað við vitum, hvað við þurfum að læra, og hvað við getum ekki vitað.
+:::
+
+::: {.hero-follow .fragment .fade-in}
+Stærsta áskorunin er að þetta er samvinnuverkefni — bæði þeirra sem skrifa og þeirra sem lesa.
+:::
+
+::: {.closing-question .fragment .fade-in}
+Hvaða spurningum getum við **svarað núna**? Hvaða spurningar þurfa **meiri upplýsingar**? Hvaða spurningum er **ekki hægt að svara**?
+:::
+
+
+## {data-name="Lokaorð" .center .centered-text}
+
+::: {.three-questions}
+
+::: {.fragment .fade-in}
+[1. Er ég forvitin — eða er ég að verja afstöðu?]{.question}
+[— Tim Harford]{.attribution}
+:::
+
+::: {.fragment .fade-in}
+[2. Er þetta sett fram til að upplýsa mig — eða til að sannfæra mig?]{.question}
+[— David Spiegelhalter]{.attribution}
+:::
+
+::: {.fragment .fade-in}
+[3. Reyndu ekki að auka traust, sýndu traustverðugleika.]{.question}
+[— Onora O'Neill]{.attribution}
+:::
+
+:::

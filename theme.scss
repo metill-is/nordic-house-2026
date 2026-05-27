@@ -1,0 +1,625 @@
+/*-- scss:defaults --*/
+
+// ESBvaktin Design Tokens
+$bg:        #F5F0E8;
+$text:      #1C1A17;
+$accent:    #0D6A63;
+$muted:     #6B6358;
+$rule:      #D5CFC5;
+
+$primary:   $accent;
+$secondary: $bg;
+
+$body-bg:                   $bg;
+$body-color:                $text;
+
+$font-size-base:            2rem;
+$font-family-base:          "Source Serif 4", Georgia, serif;
+$font-family-sans-serif:    "DM Sans", "Source Sans 3", sans-serif;
+
+$headings-color:            $text;
+$headings-font-weight:      500;
+$headings-font-family:      "Fraunces", Georgia, serif;
+
+$link-color:                $accent;
+
+/*-- scss:rules --*/
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap');
+
+.reveal h1 {
+    color: $text;
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 2.8rem;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+}
+
+.reveal h2 {
+    color: $text;
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 2.0rem;
+    font-weight: 500;
+    padding-top: 20px;
+    letter-spacing: -0.01em;
+}
+
+.reveal p {
+    font-family: "Source Serif 4", Georgia, serif;
+    line-height: 1.65;
+}
+
+.reveal strong {
+    color: $accent;
+}
+
+.reveal p.subtitle {
+    color: $muted;
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+}
+
+.reveal p.author {
+    color: $text;
+    font-family: "Source Serif 4", Georgia, serif;
+}
+
+.reveal p.institute {
+    color: $muted;
+    font-family: "DM Sans", sans-serif;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.reveal a {
+    color: $accent;
+}
+
+.reveal .slides {
+    font-size: 1.1em;
+}
+
+/* Number grid for scale slide */
+.number-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem 4rem;
+    text-align: center;
+    padding: 2rem 4rem;
+}
+
+.number-grid .number {
+    font-family: "DM Sans", sans-serif;
+    font-size: 4rem;
+    font-weight: 700;
+    color: $text;
+    line-height: 1;
+}
+
+.number-grid .label {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.1rem;
+    color: $muted;
+    margin-top: 0.3rem;
+}
+
+/* Closing slide large number */
+.big-number {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 10rem;
+    font-weight: 500;
+    color: $text;
+    line-height: 1;
+    letter-spacing: -0.03em;
+}
+
+.closing-text {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.3rem;
+    color: $muted;
+    margin-top: 1rem;
+}
+
+.closing-question {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.7rem;
+    color: $text;
+    font-style: italic;
+    margin-top: 2.5rem;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.closing-question p {
+    font-style: italic;
+}
+
+/* Key line callout */
+.key-line {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.5rem;
+    color: $text;
+    border-left: 3px solid $accent;
+    padding-left: 1rem;
+    margin: 1.5rem 0;
+    line-height: 1.5;
+}
+
+/* Pipeline diagram — mirrors esbvaktin.is homepage pipeline */
+.pipeline {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 0;
+    margin-top: 2.5rem;
+    padding: 0 2rem;
+}
+
+.pipeline-step {
+    flex: 1;
+    max-width: 340px;
+    display: grid;
+    gap: 0.4rem;
+    padding: 1.4rem 1.5rem 1.2rem;
+    background: rgba(255, 255, 255, 0.45);
+    border: 1px solid $rule;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.pipeline-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 50%;
+    background: $accent;
+    color: #fff;
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 1.0rem;
+    font-weight: 700;
+}
+
+.pipeline-label {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: $text;
+    margin-top: 0.15rem;
+    display: block;
+}
+
+.pipeline-desc {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.8rem;
+    color: $muted;
+    line-height: 1.4;
+    display: block;
+}
+
+.pipeline-count {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: $accent;
+    margin-top: 0.1rem;
+    display: block;
+}
+
+.pipeline-arrow {
+    display: flex;
+    align-items: center;
+    padding: 0 0.6rem;
+    color: $muted;
+    font-size: 1.6rem;
+    flex-shrink: 0;
+}
+
+/* Verdict dots in the final pipeline step (Unicode ● with inline color) */
+.pipeline-verdicts {
+    display: block;
+    font-size: 1.6rem;
+    letter-spacing: 0.15em;
+    margin-top: 0.3rem;
+    line-height: 1;
+}
+
+/* Micro-example flowing through the pipeline */
+.pipeline-example {
+    margin-top: 2.5rem;
+    padding: 1.2rem 2rem;
+    border-left: 3px solid $accent;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 0 6px 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.pipeline-example .ex-cell {
+    display: inline-flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.pipeline-example .ex-label {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: $muted;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    display: block;
+    margin-bottom: 0.15rem;
+}
+
+.pipeline-example .ex-content {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.2rem;
+    color: $text;
+    line-height: 1.4;
+}
+
+.pipeline-example .ex-content em {
+    font-style: italic;
+}
+
+.pipeline-example .ex-content .ex-source {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1rem;
+    color: $muted;
+    display: block;
+    margin-top: 0.1rem;
+}
+
+.pipeline-example .ex-content .ev-id {
+    font-family: "DM Sans", sans-serif;
+    font-size: 0.9rem;
+    color: $accent;
+    font-weight: 500;
+}
+
+.pipeline-example .ex-arrow {
+    color: $muted;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+    align-self: center;
+}
+
+.pipeline-example .ex-verdict {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+    padding: 0.2rem 0.7rem;
+    border-radius: 4px;
+    white-space: nowrap;
+    align-self: center;
+}
+
+.ex-verdict--misleading {
+    color: #8b3d5e;
+    background: rgba(139, 61, 94, 0.1);
+}
+
+.ex-verdict--partial {
+    color: #8a6a1e;
+    background: rgba(138, 106, 30, 0.1);
+}
+
+/* Discourse table */
+.discourse-table {
+    margin-top: 0.5rem;
+    padding: 0 0.5rem;
+}
+
+.discourse-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.8rem;
+    line-height: 1.55;
+}
+
+.discourse-table thead th {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.0rem;
+    font-weight: 500;
+    color: $muted;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 0.7rem 1.2rem;
+    border-bottom: 2px solid $rule;
+    text-align: left;
+}
+
+.discourse-table thead th:first-child {
+    width: 13%;
+}
+
+.discourse-table tbody td {
+    padding: 1.4rem 1.2rem;
+    border-bottom: 1px solid $rule;
+    vertical-align: top;
+    color: $text;
+}
+
+.discourse-table tbody td:first-child {
+    width: 13%;
+}
+
+.discourse-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.topic-label {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: $accent;
+    white-space: nowrap;
+    display: block;
+}
+
+.topic-meta {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1rem;
+    color: $muted;
+    font-weight: 400;
+    display: block;
+    margin-top: 0.2rem;
+}
+
+.td-stat {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    color: $accent;
+}
+
+/* Three questions closing */
+.three-questions {
+    text-align: left;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.three-questions .question {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 2.2rem;
+    color: $text;
+    display: block;
+    margin-top: 1.2rem;
+    line-height: 1.4;
+}
+
+.three-questions .attribution {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.4rem;
+    color: $muted;
+    display: block;
+    margin-top: 0.2rem;
+    margin-bottom: 0.8rem;
+}
+
+/* Centered text slides */
+.reveal .slides section.centered-text {
+    text-align: center;
+}
+
+.reveal .slides section.centered-text .three-questions {
+    text-align: left;
+    display: inline-block;
+}
+
+/* Hero statement (Upphaf slide) */
+.hero-statement {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 3rem;
+    color: $text;
+    line-height: 1.5;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.hero-follow {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 2rem;
+    color: $muted;
+    margin-top: 2rem;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Headline stack: real article cards from the database */
+.headline-stack {
+    margin-top: 2.5rem;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+/* Database-style article cards */
+.db-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid $rule;
+    border-radius: 8px;
+    padding: 0.6rem 1.0rem;
+    border-left: 3px solid $rule;
+}
+
+.db-card.hl--membership {
+    border-left-color: #a63a2b;
+    background: rgba(166, 58, 43, 0.04);
+}
+
+.db-card.hl--negotiation {
+    border-left-color: $accent;
+    background: rgba(13, 106, 99, 0.04);
+}
+
+.db-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem;
+}
+
+.db-card-header .db-source {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: $accent;
+    padding: 0.15rem 0.45rem;
+    border: 1px solid $accent;
+    border-radius: 4px;
+}
+
+.db-card-header time {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.2rem;
+    color: $muted;
+}
+
+.db-card-title {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.6rem;
+    color: $text;
+    line-height: 1.35;
+}
+
+.db-card-title strong {
+    font-weight: 600;
+}
+
+.hl--membership strong {
+    color: #a63a2b;
+}
+
+.hl--negotiation strong {
+    color: $accent;
+}
+
+.headline-note {
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.8rem;
+    color: $muted;
+    text-align: center;
+    margin-top: 1.2rem;
+    letter-spacing: 0.01em;
+}
+
+/* Claim grid: 2×2 anchor claims transition slide */
+.claim-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    max-width: 1400px;
+    margin: 2rem auto 0;
+    padding: 0 1rem;
+}
+
+.db-card.hl--neutral {
+    border-left-color: #8a6a1e;
+    background: rgba(138, 106, 30, 0.04);
+}
+
+.db-card-meta {
+    font-family: "DM Sans", sans-serif;
+    font-size: 0.6rem;
+    color: $muted;
+    letter-spacing: 0.02em;
+}
+
+.db-verdict {
+    font-family: "DM Sans", sans-serif;
+    font-size: 0.6rem;
+    font-weight: 500;
+    color: #8a6a1e;
+    padding: 0.1rem 0.4rem;
+    border: 1px solid #8a6a1e;
+    border-radius: 4px;
+}
+
+/* Hide empty headings (untitled slides) */
+.reveal .slides section.no-heading > h2:first-child {
+    display: none;
+}
+
+/* Title slide refinements */
+#title-slide {
+    text-align: center;
+}
+
+#title-slide h1 {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 3.2rem;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    color: $text;
+    padding-bottom: 1.2rem;
+    border-bottom: 2px solid $rule;
+    display: inline-block;
+}
+
+#title-slide .subtitle {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.4rem;
+    color: $muted;
+    margin-top: 0.5rem;
+}
+
+#title-slide .author {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.1rem;
+    color: $text;
+    margin-top: 2.5rem;
+}
+
+/* Footer */
+.footer {
+    font-family: "DM Sans", sans-serif;
+    font-size: 0.75rem;
+    color: $muted;
+    letter-spacing: 0.04em;
+}
+
+.footer a {
+    color: $muted;
+    text-decoration: none;
+}
+
+/* Fragment transitions */
+.reveal .slides section .fragment {
+    transition: all 0.4s ease;
+}
+
+/* Table row reveal animation */
+.discourse-table tbody tr.fragment.visible {
+    animation: row-arrive 0.6s ease-out;
+}
+
+@keyframes row-arrive {
+    from {
+        border-left: 3px solid $accent;
+        background-color: rgba(13, 106, 99, 0.04);
+    }
+    to {
+        border-left: 3px solid transparent;
+        background-color: transparent;
+    }
+}
